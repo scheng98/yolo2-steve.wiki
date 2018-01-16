@@ -14,3 +14,11 @@ This is branched out of official darknet located at https://github.com/pjreddie/
 A simple tool for labeling object bounding boxes in images, implemented with Python Tkinter.
 ### [convert.py](https://github.com/Guanghan/darknet/blob/master/scripts/convert.py)
 Convert annotation to darknet format
+### opencv camera calibration
+scheng@steve-ibuypower-linux:~/sw/opencv/samples/build/cpp$  ./cpp-example-calibration -w=9 -h=6 -n=14
+-w: number of chess board squares per row
+-h: number of chess board squares per column
+-n: number of frames for calibration
+The output is saved at ./samples/build/cpp/out_camera_data.yml
+Using webcam.
+The source code is located at opencv/samples/cpp/calibration.cpp
